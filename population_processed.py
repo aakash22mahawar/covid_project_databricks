@@ -144,5 +144,5 @@ df_pop.write \
     .mode("overwrite") \
     .save(
         "abfss://processed@coviddadl.dfs.core.windows.net/"
-        "population/population_by_age"
+        "population/"
     )
